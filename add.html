@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Add Two Numbers</title>
+</head>
+<body>
+  <h2>Addition of Two Numbers</h2>
+
+  First Number: <input type="number" id="num1"><br><br>
+  Second Number: <input type="number" id="num2"><br><br>
+
+  <button onclick="addNumbers()">Add</button>
+
+  <p id="result"></p>
+
+  <script>
+    function addNumbers() {
+      var n1 = parseFloat(document.getElementById("num1").value);
+      var n2 = parseFloat(document.getElementById("num2").value);
+      var sum = n1 + n2;
+      document.getElementById("result").innerHTML = "Sum: " + sum;
+    }
+  </script>
+</body>
+</html>

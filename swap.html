@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Swap Two Numbers</title>
+</head>
+<body>
+  <h2>Swap Two Numbers</h2>
+
+  Number 1: <input type="number" id="num1"><br><br>
+  Number 2: <input type="number" id="num2"><br><br>
+
+  <button onclick="swapNumbers()">Swap</button>
+
+  <p id="result"></p>
+
+  <script>
+    function swapNumbers() {
+      var a = parseFloat(document.getElementById("num1").value);
+      var b = parseFloat(document.getElementById("num2").value);
+
+      // Using temporary variable
+      var temp = a;
+      a = b;
+      b = temp;
+
+      document.getElementById("result").innerHTML = 
+        "After swapping:<br>Number 1 = " + a + "<br>Number 2 = " + b;
+    }
+  </script>
+</body>
+</html>

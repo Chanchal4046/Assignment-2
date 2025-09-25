@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Reverse Number</title>
+</head>
+<body>
+  <h2>Reverse a Number</h2>
+
+  Number: <input type="number" id="num"><br><br>
+  <button onclick="reverse()">Reverse</button>
+
+  <p id="result"></p>
+
+  <script>
+    function reverse() {
+      var n = parseInt(document.getElementById("num").value);
+      var rev = 0;
+
+      while (n > 0) {
+        rev = rev * 10 + n % 10;
+        n = Math.floor(n / 10);
+      }
+
+      document.getElementById("result").innerHTML = "Reversed Number: " + rev;
+    }
+  </script>
+</body>
+</html>
